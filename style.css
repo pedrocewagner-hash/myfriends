@@ -790,3 +790,335 @@ footer { background: #fff; border-top: 1px solid #dee3e5; padding: 48px 20px 24p
 .advento-form button:hover {
   background-color: #b30a10;
 }
+
+/* ============================================
+   BIBLIOTECA (RECURSOS.HTML): SECÇÃO REFLEXÕES
+   ============================================ */
+.reflexoes-section {
+  padding: 48px 20px 24px;
+  background-color: #ffffff;
+}
+
+.sec-header-recursos {
+  margin-bottom: 24px;
+}
+
+.sec-header-recursos .sec-label {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #d70f15;
+  margin-bottom: 6px;
+}
+
+.sec-header-recursos h2 {
+  font-family: 'Clash Display', sans-serif;
+  font-size: clamp(24px, 3.5vw, 32px);
+  color: #38383d;
+  margin: 0;
+}
+
+.artigos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.artigo-card {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  background-color: #ffffff;
+  border: 1px solid #dee3e5;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.artigo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  border-color: #c8d0d4;
+}
+
+.artigo-card-img {
+  background-color: #f4f2ed;
+  overflow: hidden;
+}
+
+.artigo-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.artigo-card-content {
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.artigo-card-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #d70f15;
+  margin-bottom: 10px;
+}
+
+.artigo-card-content h3 {
+  font-family: 'Clash Display', sans-serif;
+  font-size: clamp(20px, 2.5vw, 25px);
+  line-height: 1.25;
+  color: #38383d;
+  margin: 0 0 12px 0;
+}
+
+.artigo-card-content p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #6e7d8c;
+  margin: 0 0 18px 0;
+}
+
+.artigo-card-link {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #38383d;
+}
+
+.artigo-card:hover .artigo-card-link {
+  color: #d70f15;
+}
+
+@media (max-width: 768px) {
+  .artigo-card {
+    grid-template-columns: 1fr;
+  }
+  .artigo-card-img {
+    aspect-ratio: 1200 / 630;
+  }
+  .artigo-card-content {
+    padding: 22px 20px;
+  }
+}
+
+/* ============================================
+   MODELO DE ARTIGO INDIVIDUAL (/ARTIGOS/)
+   ============================================ */
+.artigo-hero {
+  padding: 64px 20px 28px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f3f5;
+}
+
+.artigo-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.artigo-voltar {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6e7d8c;
+  text-decoration: none;
+  margin-bottom: 20px;
+  transition: color 0.2s;
+}
+
+.artigo-voltar:hover {
+  color: #d70f15;
+}
+
+.artigo-meta {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #d70f15;
+  margin-bottom: 14px;
+}
+
+.artigo-hero h1 {
+  font-family: 'Clash Display', sans-serif;
+  font-size: clamp(28px, 4.5vw, 42px);
+  line-height: 1.2;
+  color: #38383d;
+  margin: 0;
+}
+
+.artigo-body {
+  padding: 36px 20px 64px;
+  background-color: #ffffff;
+}
+
+.artigo-figura {
+  margin: 0 0 36px 0;
+}
+
+.artigo-figura img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.artigo-figura figcaption {
+  margin-top: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: #6e7d8c;
+  text-align: right;
+}
+
+.artigo-body p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #38383d;
+  margin-bottom: 24px;
+}
+
+.artigo-body p a {
+  color: #d70f15;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.recurso-callout {
+  margin-top: 40px;
+  padding: 28px 32px;
+  background-color: #f7f9fa;
+  border-left: 4px solid #d70f15;
+  border-radius: 8px;
+}
+
+.recurso-callout h3 {
+  font-family: 'Clash Display', sans-serif;
+  font-size: 22px;
+  color: #38383d;
+  margin: 0 0 10px 0;
+}
+
+.recurso-callout p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #6e7d8c;
+  margin-bottom: 20px;
+}
+
+.btn-recurso {
+  display: inline-block;
+  background-color: #38383d;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  padding: 13px 22px;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-recurso:hover {
+  background-color: #232327;
+}
+
+.artigo-conversa-sec {
+  background-color: #f7f9fa;
+  padding: 72px 20px;
+  border-top: 1px solid #dee3e5;
+}
+
+.artigo-conversa-box {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.artigo-conversa-box h2 {
+  font-family: 'Clash Display', sans-serif;
+  font-size: clamp(26px, 4vw, 34px);
+  color: #38383d;
+  margin-bottom: 14px;
+}
+
+.artigo-conversa-box > p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #6e7d8c;
+  margin-bottom: 32px;
+}
+
+.artigo-conversa-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.artigo-conversa-form input,
+.artigo-conversa-form textarea {
+  width: 100%;
+  padding: 15px 16px;
+  border: 1px solid #dee3e5;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  color: #38383d;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.artigo-conversa-form input:focus,
+.artigo-conversa-form textarea:focus {
+  outline: none;
+  border-color: #d70f15;
+}
+
+.artigo-conversa-form button {
+  background-color: #d70f15;
+  color: #ffffff;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 4px;
+}
+
+.artigo-conversa-form button:hover {
+  background-color: #b30a10;
+}
+
+.newsletter-nota {
+  margin-top: 28px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #6e7d8c;
+}
+
+.newsletter-nota a {
+  color: #38383d;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
