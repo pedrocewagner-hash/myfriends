@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 
@@ -39,22 +39,52 @@
   <section class="hero-page">
     <div class="container">
       <h1>Biblioteca</h1>
-      <p>Explora a nossa base de dados com vídeos, podcasts, artigos e ferramentas desenhadas para te equipar na missão urbana.</p>
+      <p>Explora as nossas reflexões e a base de dados com ferramentas, vídeos, podcasts e leituras desenhadas para te equipar na missão.</p>
     </div>
   </section>
 
+  <!-- REFLEXÕES ORIGINAIS MYFRIENDS (INDEXÁVEIS PELO GOOGLE) -->
+  <section class="reflexoes-section">
+    <div class="container">
+      <div class="sec-header-recursos">
+        <span class="sec-label">Reflexões & Paradigma</span>
+        <h2>Textos</h2>
+      </div>
+
+      <div class="artigos-lista">
+        <a href="artigos/margem-para-fazer-discipulos.html" class="artigo-card">
+          <div class="artigo-card-img">
+            <img src="artigos/disponibilidade.jpg" alt="Gravura de Georg Pencz: Cristo cura a mulher com fluxo de sangue" />
+          </div>
+          <div class="artigo-card-content">
+            <span class="artigo-card-tag">Reflexão · 4 min de leitura</span>
+            <h3>O custo da disponibilidade: porque precisamos de margem para fazer discípulos</h3>
+            <p>Se temos uma vida preenchida com semanas de antecedência, como podemos estar disponíveis para o inesperado — esse ingrediente valiosíssimo de qualquer amizade verdadeira?</p>
+            <span class="artigo-card-link">Ler reflexão →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BASE DE DADOS AIRTABLE -->
   <section class="airtable-section" style="padding: 40px 20px 80px;">
     <div class="container">
+
+      <div class="sec-header-recursos">
+        <span class="sec-label">Curadoria</span>
+        <h2>Base de Recursos</h2>
+      </div>
       
       <!-- OS TEUS BOTÕES DE FILTRO REAIS -->
-      <div class="filtros-wrap" style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px;">
+      <div class="filtros-wrap" style="display: flex; gap: 12px; justify-content: flex-start; flex-wrap: wrap; margin-bottom: 24px;">
         <button class="btn-filtro ativo" onclick="mudarFiltro(this, 'https://airtable.com/embed/app5gcUeH0Shivk51/shrNdJff5IW9CCMrm?viewControls=on')">Ferramentas</button>
         <button class="btn-filtro" onclick="mudarFiltro(this, 'https://airtable.com/embed/app5gcUeH0Shivk51/shrJEbuUSP6yhXouB?viewControls=on')">Vídeos</button>
         <button class="btn-filtro" onclick="mudarFiltro(this, 'https://airtable.com/embed/app5gcUeH0Shivk51/shrnA5aeWzSrznlPY?viewControls=on')">Podcasts</button>
         <button class="btn-filtro" onclick="mudarFiltro(this, 'https://airtable.com/embed/app5gcUeH0Shivk51/shrtmxTkrRgT6V07F?viewControls=on')">Livros/Artigos</button>
       </div>
 
-      <!-- A CAIXA DO AIRTABLE (Alturas corrigidas para evitar dupla barra de rolagem) -->
+      <!-- A CAIXA DO AIRTABLE -->
       <div class="airtable-wrap" style="height: 800px; width: 100%; border-radius: 12px; overflow: hidden; background: #f7f9fa; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
         <iframe id="iframe-recursos" class="airtable-embed" src="https://airtable.com/embed/app5gcUeH0Shivk51/shrNdJff5IW9CCMrm?viewControls=on" frameborder="0" width="100%" height="100%" style="background: transparent;"></iframe>
       </div>
@@ -65,14 +95,9 @@
   <!-- O MOTOR QUE TROCA AS VISTAS INSTANTANEAMENTE -->
   <script>
     function mudarFiltro(botao, link) {
-      // 1. Altera o link do iframe para a categoria clicada
       document.getElementById('iframe-recursos').src = link;
-      
-      // 2. Limpa o estado ativo (vermelho) de todos os botões
       let botoes = document.querySelectorAll('.btn-filtro');
       botoes.forEach(b => b.classList.remove('ativo'));
-      
-      // 3. Ativa o botão que acabou de ser clicado
       botao.classList.add('ativo');
     }
   </script>
